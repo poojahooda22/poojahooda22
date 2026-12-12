@@ -18,7 +18,7 @@ jobs:
       # Pushing the generated files to the output branch.
       contents: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Draw the contribution snake
         uses: Platane/snk/svg-only@v3
